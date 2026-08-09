@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> С Днём рожденния Слизунька!)❤️</title>
+    <!-- Подключаем шрифт Hachi Maru Pop -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Контейнер для объёмных 3D шариков -->
+    <div class="balloon-container" id="balloonContainer"></div>
+
+    <!-- СЕКЦИЯ 1: Главное приветствие -->
+    <section class="welcome-section">
+        <div class="interactive-welcome-container">
+            <div class="liza-character-frame">
+                <img src="pusheen.gif" alt="Привет!" class="live-gift-character">
+            </div>
+            <div class="speech-bubble-card">
+                <h2> Лизонькааа, приветиик)))</h2>
+                <p id="typingParagraph"></p>
+                <div class="scroll-hint-arrow">▼</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ 2: Асимметричная мини-игра -->
+    <section class="game-section">
+        <div class="asymmetric-game-container">
+            <div class="game-question-bubble">
+                <h3> Проверка на мою бурмалду👑</h3>
+                <p id="questionText">            Что из этого правда?) </p>
+                <div id="gameFeedbackContainer" class="game-gif-wrapper">
+                    <img src="" alt="Результат" id="gameFeedbackGif">
+                    <p id="gameFeedbackText"></p>
+                </div>
+            </div>
+            <div class="game-asymmetric-options">
+                <button class="option-cloud-btn pos-left" onclick="checkAnswer(false)">
+                    Ты красивая, умная и чистая няшечка 🥰
+                </button>
+                <button class="option-cloud-btn pos-right-shifted" onclick="checkAnswer(true)">
+                    Ты вонючкаа, моя любими свинка ❤️
+                </button>
+                <button class="option-cloud-btn pos-left" onclick="checkAnswer(false)">
+                    Никогда не тупишь, всегда радуешь своим умом) 
+                </button>
+            </div>
+        </div>
+    </section>
+
+     <!-- СЕКЦИЯ 3: Интерактивная карусель строго ПО ЭСКИЗУ ✏️ -->
+    <section class="slider-section">
+        <div class="scrapbook-slider-container">
+            
+            <!-- ВЕРХНЯЯ ЗОНА: Облако слева -> ФОТО -> Облако справа -->
+            <div class="slider-main-row">
+                <div class="side-bubble bubble-left">
+                    <h4 id="storyTitle"> Какая красотка 😍</h4>
+                </div>
+
+                <div class="polaroid-frame-3d">
+                    <img src="liza1.jpg" alt="Лиза" id="currentLargePhoto">
+                </div>
+
+                <div class="side-bubble bubble-right">
+                    <p id="storyDescription">Ты редко радуешь меня своими фотками, так что я невероятню ценю каждую, хотелось бы получать их чуточку чаще, ведь ты выглядишь на все 67/100😘</p>
+                </div>
+            </div>
+
+            <!-- НИЖНЯЯ ЗОНА: Панель-волна с Кирби НА НЕЙ -->
+            <div class="kirby-navigation-bar">
+                
+                <!-- Наша SVG-волна теперь служит фоновым подиумом внутри контейнера -->
+                <div class="wave-podium-background">
+                    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                        <path d="M0,60 C150,90 300,30 450,60 C600,90 750,30 900,60 C1050,90 1200,30 1250,60 L1250,120 L0,120 Z" fill="rgba(255, 255, 255, 0.35)"></path>
+                    </svg>
+                </div>
+
+                <!-- Левый идущий Кирби -->
+                <button class="kirby-btn btn-prev" onclick="changeSlide(-1)">
+                    <img src="kirby.gif" alt="Назад" class="kirby-gif">
+                </button>
+                
+                <!-- Центральный маркер-фотокарточка плёнки -->
+                <div class="center-photo-icon">📸</div>
+                
+                <!-- Правый идущий Кирби -->
+                <button class="kirby-btn btn-next" onclick="changeSlide(1)">
+                    <img src="kirby.gif" alt="Вперед" class="kirby-gif">
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+           <!-- СЕКЦИЯ 4: Музыкальный плеер -->
+    <section class="music-section">
+        <div class="split-music-container">
+            
+            <!-- ВОТ ЭТОТ БЛОК ДЛЯ ВИНИЛА НУЖНО ДОБАВИТЬ СЛЕВА (ВСТАВЬ СЮДА): -->
+            <div class="standalone-vinyl-card-clean">
+                <div class="vinyl-disk-glass" id="vinylDisk">
+                    <img src="track-cover.jpg" alt="Обложка" class="vinyl-cover-center" id="vinylCover">
+                </div>
+            </div>
+                <!-- Здесь твоя гифка котика и кнопки песен... -->
+
+
+                       <!-- ПРАВАЯ СТОРОНА: Котик + ТВОЙ ЗАГОЛОВОК ПЛЕЙЛИСТА -->
+            <div class="standalone-tracks-column">
+                
+                <!-- Твоя гифка с котиком сверху -->
+                <div class="playlist-cat-wrapper">
+                    <img src="Cat.gif.gif" alt="Праздничный котик" class="playlist-top-cat">
+                </div>
+
+                <!-- ОБНОВЛЕННАЯ СТИЛЬНАЯ ПЛАШКА-ЗАГОЛОВОК ДЛЯ ПЛЕЙЛИСТА -->
+<p style="color: #ff5c8a; font-size: 15px; text-align: center; margin: 15px 0; font-weight: bold; background: rgba(255, 255, 255, 0.85); padding: 10px 20px; border-radius: 20px; border: 1.5px solid #ffccd5; box-shadow: 0 8px 20px rgba(138, 4, 49, 0.15), 0 0 15px rgba(255, 92, 138, 0.2); width: fit-content; margin-left: auto; margin-right: auto;">
+    Песенки с которыми я тебя ассоциирую🎶
+</p>
+
+
+                <!-- 3 отдельных парящих окошка с песнями (ОНИ У ТЕБЯ УЖЕ ЕСТЬ) -->
+                <button class="track-cloud-box track-pos-1" data-src="track1.mp3" onclick="playSelectedTrack(this)">
+                    <span class="track-icon"></span> Lida & Серега Пират — ЧСВ
+                </button>
+                
+                <button class="track-cloud-box track-pos-2-shifted" data-src="track2.mp3" onclick="playSelectedTrack(this)">
+                    <span class="track-icon"></span> Егор Крид - Самая Самая
+                </button>
+                
+                <button class="track-cloud-box track-pos-3" data-src="track3.mp3" onclick="playSelectedTrack(this)">
+                    <span class="track-icon"></span> Валентин Стрыкало - Я бью женщин и детей
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <audio id="soundWin" src="win.mp3"></audio>
+    <audio id="soundLoose" src="loose.mp3"></audio>
+    <audio id="birthdayAudio" loop></audio>
+
+    <script src="script.js"></script>
+
+               <!-- СЕКЦИЯ 5: Главная кульминация — Идеальный цельный конверт из Canva -->
+    <section class="final-section">
+        <div class="envelope-wrapper-3d" id="envelopeBlock" onclick="openBirthdayLetter()">
+            
+            <!-- Твой готовый, красивый конверт с печатью из Канвы -->
+            <div class="envelope-front-body-clean">
+                <img src="envelope.png" alt="Конверт" class="canva-envelope-img">
+                <p class="envelope-front-text"> Только для самй крутой девочки 😎<br><span> Тыкни лапкой >~< </span></p>
+            </div>
+
+            <!-- Твоё скрытое письмо, которое взлетит вверх -->
+            <div class="letter-inside-paper" id="birthdayLetterPaper">
+                <h2> С ДНЁМ РОЖДЕНИЯ ЛИЗУНЯ🎂🎉</h2>
+                <p id="finalLetter">
+                    Лиза, ты чудо, я поздравляю тебя с этим чудесным днём) Ты невероятная, умная, красивая и милая девочка, за то время что я тебя знаю ты много раз меня удивляла и показывала насколько ты особенная, с тобой весело и интересно, иногда ты бесишь, но мы быстро миримся и всё обговариваем, ТЫ ЧУДО! Я благодарен тебе за каждую минуту и за каждое сообщение, ты моё солнышко и я поздравляю тебя в такой день, желаю только наилучшего : денег ( чтобы донатить мне в роблакс и покупать розы), верных подружек, себя чудесного держать единственным и не отпускать🙄, конечно же ОГРОМНУЮ КУЧУ ЗДОРОВЬЯ ДАВАЙ ВЫЗДОРАВЛИВАЙ ДУРОЧКА Я ПЕРЕЖИВАЮ, счастья и исполнения каждой твоей мечты, а я всегда буду рядом и со всем тебе помогу!) ПОЗДРАВЛЯЮ ТЕБЯ С ДНЁМ РОЖДЕННИЯ ЛИЗОНЬКААА💕💕💕
+                </p>
+                <div class="letter-final-emojis">🍰🍰🍰🍰🍰</div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
